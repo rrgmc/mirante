@@ -1,5 +1,8 @@
 # <img src="resources/icons/mirante.svg" alt="" width="40" height="40"> Mirante
 
+> [!WARNING]
+> **Mirante is deprecated in favour of [Mirante Pages](https://github.com/rrgmc/mirantepages).** Mirante became too complex and hard to use, and Mirante Pages is a much simpler app. This repository is no longer maintained.
+
 Mirante is a personal desktop dashboard for all of one person's work. Work is organised in groups, projects and tasks. Each task collects its items on dashboards that the user can arrange freely. An item can be anything a module provides; the [modules](#modules) below are included. It is built with Qt 6 for Windows, macOS and Linux.
 
 A workspace is stored as ordinary files and folders in the filesystem. This makes it compatible with file syncing apps such as Dropbox or Google Drive, so the same workspace can be used on several computers without a server.
